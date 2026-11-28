@@ -1,0 +1,24 @@
+server:
+  port: 9001
+  tomcat:
+    connection-timeout: 2s
+    keep-alive-timeout: 15s
+    threads:
+      max: 50
+      min-spare: 5
+
+spring:
+  application:
+    name: catalog-service
+  main:
+    banner-mode: off
+  datasource:
+    username: admin
+    password: admin
+    url: jdbc:postgresql://localhost:5432/bookshop_catalog_db
+    hikari:
+      connection-timeout: 2000
+      maximum-pool-size: 5
+
+  flyway:
+    enabled: true
