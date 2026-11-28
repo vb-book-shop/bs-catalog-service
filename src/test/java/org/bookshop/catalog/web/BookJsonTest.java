@@ -16,7 +16,7 @@ public class BookJsonTest {
 
   @Test
   void testSerialize() throws Exception {
-    var book = Book.of("1234567890", "Title", "Author", 9.90);
+    var book = Book.of("1234567890", "Title", "Author", 9.90, null);
     var json = tester.write(book);
 
     assertThat(json).extractingJsonPathStringValue("@.isbn").isEqualTo(book.isbn());
@@ -33,11 +33,12 @@ public class BookJsonTest {
           "title": "Title",
           "author": "Author",
           "price": 9.90,
+          "publisher": "ABC",
           "version": 0
         }
         """;
 
-    var expected = Book.of("1234567890", "Title", "Author", 9.90);
+    var expected = Book.of("1234567890", "Title", "Author", 9.90, "ABC");
 
     assertThat(tester.parse(json))
         .usingRecursiveComparison()
