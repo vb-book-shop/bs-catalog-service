@@ -13,8 +13,8 @@ spring:
   main:
     banner-mode: off
   datasource:
-    username: admin
-    password: admin
+    username: my_user
+    password: my_pass
     url: jdbc:postgresql://localhost:5432/bookshop_catalog_db
     hikari:
       connection-timeout: 2000
