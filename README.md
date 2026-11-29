@@ -6,12 +6,12 @@ BookStore Catalog Service – a Spring Boot REST API for managing the book catal
 
 - **Java 25**
 - **Spring Boot 4.2.0**
-- Spring Web MVC
-- Spring Data JDBC
-- Spring Validation
-- **Flyway** (database migrations)
-- **PostgreSQL** (database)
-- Maven
+- **Spring Web MVC**
+- **Spring Data JDBC**
+- **Spring Validation**
+- **Flyway (database migrations)**
+- **PostgreSQL (database)**
+- **Maven**
 
 ## 🚀 Getting Started
 
