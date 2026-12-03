@@ -3,7 +3,7 @@
 
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.bookshop</groupId>
-  <artifactId>catalog-service</artifactId>
+  <artifactId>bs-catalog-service</artifactId>
   <version>1.0-SNAPSHOT</version>
   <packaging>jar</packaging>
 
